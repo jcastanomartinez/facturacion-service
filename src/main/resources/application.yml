@@ -2,7 +2,7 @@ spring:
   application:
     name: facturacion-service
   datasource:
-    url: "jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5435}/${DB_NAME:facturas}"
+    url: "jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5434}/${DB_NAME:facturas_db}"
     username: "${DB_USER:fact_user}"
     password: "${DB_PASSWORD:T0byt081*}"
   jpa:
@@ -23,7 +23,7 @@ jwt:
 # URL base del document-service (RestClientConfig la necesita para poder arrancar).
 # En local por defecto apunta a localhost:8083; en k8s se sobreescribe con DOCUMENT_SERVICE_URL.
 document-service:
-  url: "${DOCUMENT_SERVICE_URL:http://localhost:8083}"
+  url: "${DOCUMENT_SERVICE_URL:http://localhost:8084}"
   connect-timeout-ms: "${DOCUMENT_SERVICE_CONNECT_TIMEOUT_MS:2000}"
   read-timeout-ms: "${DOCUMENT_SERVICE_READ_TIMEOUT_MS:30000}"
 
